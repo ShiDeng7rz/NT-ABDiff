@@ -1,0 +1,249 @@
+{
+  "5w9h_E_F_D": {
+    "pdb": "5w9h_E",
+    "heavy_chain": "E",
+    "light_chain": "F",
+    "antigen_chains": [
+      "D"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5w9h_E.pdb",
+    "retrieval_seq": "QVQLQQSGPELVRPGVSVKISCKGSGYTFTDYAIHWVKQSHAKSLEWIGVFSTYYGNTNYNQKFKGRATMTVDKSSSTAYMELARLTSEDSAIYYYWGQGTSVT",
+    "retrieval_len": 104,
+    "cdrh3_seq": "ARKSYYVDYVDAMDY",
+    "cdrh3_len": 15
+  },
+  "7bwj_H_L_E": {
+    "pdb": "7bwj",
+    "heavy_chain": "H",
+    "light_chain": "L",
+    "antigen_chains": [
+      "E"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7bwj.pdb",
+    "retrieval_seq": "QVQLQESGPGLVKPSETLSLTCTVSGYSISSGYYWGWIRQPPGKGLEWIGSIYHSGSTYYNPSLKTRVTISVDTSKNQFSLKLSSVTAADTAVYYIWGQGTMVTVSSA",
+    "retrieval_len": 108,
+    "cdrh3_seq": "ARAVVGIVVVPAAGRRAFDI",
+    "cdrh3_len": 20
+  },
+  "5tlk_D_C_X": {
+    "pdb": "5tlk_D",
+    "heavy_chain": "D",
+    "light_chain": "C",
+    "antigen_chains": [
+      "X"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlk_D.pdb",
+    "retrieval_seq": "VQLVESGGGLVKPGGSLRLSCAASGFTFSSYGMSWIRQAPGKGLEWVSYIDEGGGQTIYPDSVKGRFTISRDNAKNSLYLQMNSLRAEDTAVYYYWGQGTLVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARHRGNPFDY",
+    "cdrh3_len": 10
+  },
+  "5tlk_B_A_X": {
+    "pdb": "5tlk_B",
+    "heavy_chain": "B",
+    "light_chain": "A",
+    "antigen_chains": [
+      "X"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlk_B.pdb",
+    "retrieval_seq": "VQLQQSGPELVKPGASVKISCKASGYAFSSSWMNWVKQRPGKGLEWIGRIYPGDGDTNYNGKFKGKATLTADKSSSTAYMQLSSLTSEDSAVYFYWGQGTLVTVSAA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARSDYYGDYGFAY",
+    "cdrh3_len": 13
+  },
+  "5tlj_B_A_X": {
+    "pdb": "5tlj_B",
+    "heavy_chain": "B",
+    "light_chain": "A",
+    "antigen_chains": [
+      "X"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlj_B.pdb",
+    "retrieval_seq": "VQLQQSGPELVKPGASVKISCKASGYAFSSSWMNWVKQRPGKGLEWIGRIYPGDGDTNYNGKFKGKATLTADKSSSTAYMQLSSLTSEDSAVYFYWGQGTLVTVSAA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARSDYYGDYGFAY",
+    "cdrh3_len": 13
+  },
+  "5tl5_H_L_A": {
+    "pdb": "5tl5",
+    "heavy_chain": "H",
+    "light_chain": "L",
+    "antigen_chains": [
+      "A"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tl5.pdb",
+    "retrieval_seq": "VQLQQSGPELVKPGASVKISCKASGYAFSSSWMNWVKQRPGKGLEWIGRIYPGDGDTNYNGKFKGKATLTADKSSSTAYMQLSSLTSEDSAVYFYWGQGTLVTVSAA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARSDYYGDYGFAY",
+    "cdrh3_len": 13
+  },
+  "5tlj_D_C_X": {
+    "pdb": "5tlj_D",
+    "heavy_chain": "D",
+    "light_chain": "C",
+    "antigen_chains": [
+      "X"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlj_D.pdb",
+    "retrieval_seq": "EVKLVESGGGLVKPGGSLKLSCAASGFTFSSYTMSWVRQTPEKRLEWVAYISSGGGNTYYPDSVKGRFTISRDNARNTLYLQMSSLRSEDTAMYYYWGQGTTLTVSSA",
+    "retrieval_len": 108,
+    "cdrh3_seq": "SRHRGNPFDY",
+    "cdrh3_len": 10
+  },
+  "7che_A_B_R": {
+    "pdb": "7che_A",
+    "heavy_chain": "A",
+    "light_chain": "B",
+    "antigen_chains": [
+      "R"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7che_A.pdb",
+    "retrieval_seq": "VQLLESGGGVVQPGGSLRLSCAASGFAFTTYAMNWVRQAPGRGLEWVSAISDGGGSAYYADSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYYWGQGTLVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "AKTRGRGLYDYVWGSKDY",
+    "cdrh3_len": 18
+  },
+  "5tlk_H_G_Y": {
+    "pdb": "5tlk_H",
+    "heavy_chain": "H",
+    "light_chain": "G",
+    "antigen_chains": [
+      "Y"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlk_H.pdb",
+    "retrieval_seq": "VQLVESGGGLVKPGGSLRLSCAASGFTFSSYGMSWIRQAPGKGLEWVSYIDEGGGQTIYPDSVKGRFTISRDNAKNSLYLQMNSLRAEDTAVYYYWGQGTLVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARHRGNPFDY",
+    "cdrh3_len": 10
+  },
+  "7d6i_B_C_A": {
+    "pdb": "7d6i",
+    "heavy_chain": "B",
+    "light_chain": "C",
+    "antigen_chains": [
+      "A"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7d6i.pdb",
+    "retrieval_seq": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMSWVRQAPGKGLEWVANIKQDGSEKYYVDSVKGRFTISRDNAKNSLYLQMNSLRAEDTAVYYIWGQGTMVTVSSA",
+    "retrieval_len": 108,
+    "cdrh3_seq": "TRAGWVRGAFDI",
+    "cdrh3_len": 12
+  },
+  "8ds5_C_B_A": {
+    "pdb": "8ds5",
+    "heavy_chain": "C",
+    "light_chain": "B",
+    "antigen_chains": [
+      "A"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/8ds5.pdb",
+    "retrieval_seq": "EIQLVQSGAEVKKPGASVKVSCKASGYTFTNYGMNWVKQAPGQGLKWMGWINTNTGEPTYAEEFKGRFTFTLDTSISTAYMELSSLRSEDTAVYYYWGQGTTVTVSSA",
+    "retrieval_len": 108,
+    "cdrh3_seq": "AREGDAMDY",
+    "cdrh3_len": 9
+  },
+  "5w9h_H_I_G": {
+    "pdb": "5w9h",
+    "heavy_chain": "H",
+    "light_chain": "I",
+    "antigen_chains": [
+      "G"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5w9h.pdb",
+    "retrieval_seq": "QVQLQQSGPELVRPGVSVKISCKGSGYTFTDYAIHWVKQSHAKSLEWIGVFSTYYGNTNYNQKFKGRATMTVDKSSSTAYMELARLTSEDSAIYYYWGQGTSVT",
+    "retrieval_len": 104,
+    "cdrh3_seq": "ARKSYYVDYVDAMDY",
+    "cdrh3_len": 15
+  },
+  "5tlk_F_E_Y": {
+    "pdb": "5tlk",
+    "heavy_chain": "F",
+    "light_chain": "E",
+    "antigen_chains": [
+      "Y"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5tlk.pdb",
+    "retrieval_seq": "VQLQQSGPELVKPGASVKISCKASGYAFSSSWMNWVKQRPGKGLEWIGRIYPGDGDTNYNGKFKGKATLTADKSSSTAYMQLSSLTSEDSAVYFYWGQGTLVTVSAA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARSDYYGDYGFAY",
+    "cdrh3_len": 13
+  },
+  "7che_H_L_R": {
+    "pdb": "7che",
+    "heavy_chain": "H",
+    "light_chain": "L",
+    "antigen_chains": [
+      "R"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7che.pdb",
+    "retrieval_seq": "EVQLVESGGGLIQPGGSLRLSCAASGITVSSNYMSWVRQAPGKGLEWVSVIYSGGSTDYADSVKGRFTISRDKSKNTLYLQMNSLRAEDTAVYYVWGQGTTVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARDLGEAGGMDV",
+    "cdrh3_len": 12
+  },
+  "5xku_C_B_A": {
+    "pdb": "5xku",
+    "heavy_chain": "C",
+    "light_chain": "B",
+    "antigen_chains": [
+      "A"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5xku.pdb",
+    "retrieval_seq": "QVQLQESGPGLVKPSETLSLTCTVSGGSISSGGYYWSWIRQHPGKGLEWIGYIYYSGSTDYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYVWGQGTTVTVSSA",
+    "retrieval_len": 109,
+    "cdrh3_seq": "AGGSTGDRHYYYYGMDV",
+    "cdrh3_len": 17
+  },
+  "5w9h_B_C_A": {
+    "pdb": "5w9h_B",
+    "heavy_chain": "B",
+    "light_chain": "C",
+    "antigen_chains": [
+      "A"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/5w9h_B.pdb",
+    "retrieval_seq": "QVQLQQSGPELVRPGVSVKISCKGSGYTFTDYAIHWVKQSHAKSLEWIGVFSTYYGNTNYNQKFKGRATMTVDKSSSTAYMELARLTSEDSAIYYYWGQGTSVT",
+    "retrieval_len": 104,
+    "cdrh3_seq": "ARKSYYVDYVDAMDY",
+    "cdrh3_len": 15
+  },
+  "7chf_A_B_R": {
+    "pdb": "7chf",
+    "heavy_chain": "A",
+    "light_chain": "B",
+    "antigen_chains": [
+      "R"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7chf.pdb",
+    "retrieval_seq": "VQLLESGGGVVQPGGSLRLSCAASGFAFTTYAMNWVRQAPGRGLEWVSAISDGGGSAYYADSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYYWGQGTLVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "AKTRGRGLYDYVWGSKDY",
+    "cdrh3_len": 18
+  },
+  "7chf_H_L_R": {
+    "pdb": "7chf_H",
+    "heavy_chain": "H",
+    "light_chain": "L",
+    "antigen_chains": [
+      "R"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7chf_H.pdb",
+    "retrieval_seq": "EVQLVESGGGLIQPGGSLRLSCAASGIIVSSNYMTWVRQAPGKGLEWVSVIYSGGSTFYADSVKGRFTISRDNSKNTLYLQMSSLRAEDTAVYYVWGQGTTVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARDLGPYGMDV",
+    "cdrh3_len": 11
+  },
+  "7chb_H_L_R": {
+    "pdb": "7chb",
+    "heavy_chain": "H",
+    "light_chain": "L",
+    "antigen_chains": [
+      "R"
+    ],
+    "pdb_data_path": "/root/bayes-tmp/liups/MENU4Ab-main/summaries/pdb/7chb.pdb",
+    "retrieval_seq": "EVQLVESGGGLIQPGGSLRLSCAASGITVSSNYMSWVRQAPGKGLEWVSVIYSGGSTDYADSVKGRFTISRDKSKNTLYLQMNSLRAEDTAVYYVWGQGTTVTVSSA",
+    "retrieval_len": 107,
+    "cdrh3_seq": "ARDLGEAGGMDV",
+    "cdrh3_len": 12
+  }
+}

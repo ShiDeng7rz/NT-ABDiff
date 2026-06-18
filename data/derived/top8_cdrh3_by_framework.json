@@ -1,0 +1,1920 @@
+{
+  "5w9h_E_F_D": {
+    "query_pdb_field": "5w9h_E",
+    "query_cdrh3": "ARKSYYVDYVDAMDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5w9j_B_C_A",
+        "hit_pdb_field": "5w9j",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "5w9n_E_F_D",
+        "hit_pdb_field": "5w9n",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "5w9l_E_F_D",
+        "hit_pdb_field": "5w9l",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5w9k_E_F_D",
+        "hit_pdb_field": "5w9k_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "5w9j_H_I_G",
+        "hit_pdb_field": "5w9j_H",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": [
+          "G"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "5w9o_E_F_D",
+        "hit_pdb_field": "5w9o_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "5w9p_D_E_B",
+        "hit_pdb_field": "5w9p",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "5w9o_B_C_A",
+        "hit_pdb_field": "5w9o_B",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "7bwj_H_L_E": {
+    "query_pdb_field": "7bwj",
+    "query_cdrh3": "ARAVVGIVVVPAAGRRAFDI",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "8dcc_H_L_E",
+        "hit_pdb_field": "8dcc",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARAVVGIVVVPAAGRRAFDI",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7qnx_A_B_E",
+        "hit_pdb_field": "7qnx",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARPRPPDYYDNSGALLFDI",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7qnw_A_B_E",
+        "hit_pdb_field": "7qnw",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARPRPPDYYDNSGALLFDI",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7vsw_F_E",
+        "hit_pdb_field": "7vsw_F",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AREGKNGAFDI",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 5,
+        "hit_id": "7vsu_D_C",
+        "hit_pdb_field": "7vsu",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AREGKNGAFDI",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 6,
+        "hit_id": "7vsu_B_A",
+        "hit_pdb_field": "7vsu_B",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AREGKNGAFDI",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "A",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 7,
+        "hit_id": "7vsw_N_M",
+        "hit_pdb_field": "7vsw_N",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AREGKNGAFDI",
+        "hit_heavy_chain": "N",
+        "hit_light_chain": "M",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 8,
+        "hit_id": "7vsw_J_I",
+        "hit_pdb_field": "7vsw_J",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AREGKNGAFDI",
+        "hit_heavy_chain": "J",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": []
+      }
+    ]
+  },
+  "5tlk_D_C_X": {
+    "query_pdb_field": "5tlk_D",
+    "query_cdrh3": "ARHRGNPFDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "8gh4_H_L_E",
+        "hit_pdb_field": "8gh4",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ARDFYDSKIFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "6jjp_D_E_F",
+        "hit_pdb_field": "6jjp",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ASPDSSGVAY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "F"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "6jjp_A_B_C",
+        "hit_pdb_field": "6jjp_A",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ASPDSSGVAY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5kmv_E_I",
+        "hit_pdb_field": "5kmv",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ASGDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 5,
+        "hit_id": "5kmv_H_L",
+        "hit_pdb_field": "5kmv_H",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ASGDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 6,
+        "hit_id": "6xdg_B_D_E",
+        "hit_pdb_field": "6xdg",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARDRGTTMVPFDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "6att_H_L_A",
+        "hit_pdb_field": "6att",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARGGDAYNYYYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cdj_H_L_E",
+        "hit_pdb_field": "7cdj",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARDFSHQQLVPS",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      }
+    ]
+  },
+  "5tlk_B_A_X": {
+    "query_pdb_field": "5tlk_B",
+    "query_cdrh3": "ARSDYYGDYGFAY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5tlj_F_E",
+        "hit_pdb_field": "5tlj",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARSDYYGDYGFAY",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "7jix_H_L_A",
+        "hit_pdb_field": "7jix",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARGSNSFAY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7cw2_W_V_ed",
+        "hit_pdb_field": "7cw2_W",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "W",
+        "hit_light_chain": "V",
+        "hit_antigen_chains": [
+          "e",
+          "d"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7cw3_k_l_fe",
+        "hit_pdb_field": "7cw3_k",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "k",
+        "hit_light_chain": "l",
+        "hit_antigen_chains": [
+          "f",
+          "e"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7cw3_m_n_TS",
+        "hit_pdb_field": "7cw3_m",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "m",
+        "hit_light_chain": "n",
+        "hit_antigen_chains": [
+          "T",
+          "S"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7cw0_O_P_ED",
+        "hit_pdb_field": "7cw0",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "O",
+        "hit_light_chain": "P",
+        "hit_antigen_chains": [
+          "E",
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7cw3_o_p_NM",
+        "hit_pdb_field": "7cw3_o",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "o",
+        "hit_light_chain": "p",
+        "hit_antigen_chains": [
+          "N",
+          "M"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cw0_Q_R_HG",
+        "hit_pdb_field": "7cw0_Q",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "Q",
+        "hit_light_chain": "R",
+        "hit_antigen_chains": [
+          "H",
+          "G"
+        ]
+      }
+    ]
+  },
+  "5tlj_B_A_X": {
+    "query_pdb_field": "5tlj_B",
+    "query_cdrh3": "ARSDYYGDYGFAY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5tlj_F_E",
+        "hit_pdb_field": "5tlj",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARSDYYGDYGFAY",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "7jix_H_L_A",
+        "hit_pdb_field": "7jix",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARGSNSFAY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7cw2_W_V_ed",
+        "hit_pdb_field": "7cw2_W",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "W",
+        "hit_light_chain": "V",
+        "hit_antigen_chains": [
+          "e",
+          "d"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7cw3_k_l_fe",
+        "hit_pdb_field": "7cw3_k",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "k",
+        "hit_light_chain": "l",
+        "hit_antigen_chains": [
+          "f",
+          "e"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7cw3_m_n_TS",
+        "hit_pdb_field": "7cw3_m",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "m",
+        "hit_light_chain": "n",
+        "hit_antigen_chains": [
+          "T",
+          "S"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7cw0_O_P_ED",
+        "hit_pdb_field": "7cw0",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "O",
+        "hit_light_chain": "P",
+        "hit_antigen_chains": [
+          "E",
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7cw3_o_p_NM",
+        "hit_pdb_field": "7cw3_o",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "o",
+        "hit_light_chain": "p",
+        "hit_antigen_chains": [
+          "N",
+          "M"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cw0_Q_R_HG",
+        "hit_pdb_field": "7cw0_Q",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "Q",
+        "hit_light_chain": "R",
+        "hit_antigen_chains": [
+          "H",
+          "G"
+        ]
+      }
+    ]
+  },
+  "5tl5_H_L_A": {
+    "query_pdb_field": "5tl5",
+    "query_cdrh3": "ARSDYYGDYGFAY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5tlj_F_E",
+        "hit_pdb_field": "5tlj",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARSDYYGDYGFAY",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "7jix_H_L_A",
+        "hit_pdb_field": "7jix",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARGSNSFAY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7cw2_W_V_ed",
+        "hit_pdb_field": "7cw2_W",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "W",
+        "hit_light_chain": "V",
+        "hit_antigen_chains": [
+          "e",
+          "d"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7cw3_k_l_fe",
+        "hit_pdb_field": "7cw3_k",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "k",
+        "hit_light_chain": "l",
+        "hit_antigen_chains": [
+          "f",
+          "e"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7cw3_m_n_TS",
+        "hit_pdb_field": "7cw3_m",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "m",
+        "hit_light_chain": "n",
+        "hit_antigen_chains": [
+          "T",
+          "S"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7cw0_O_P_ED",
+        "hit_pdb_field": "7cw0",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "O",
+        "hit_light_chain": "P",
+        "hit_antigen_chains": [
+          "E",
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7cw3_o_p_NM",
+        "hit_pdb_field": "7cw3_o",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "o",
+        "hit_light_chain": "p",
+        "hit_antigen_chains": [
+          "N",
+          "M"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cw0_Q_R_HG",
+        "hit_pdb_field": "7cw0_Q",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "Q",
+        "hit_light_chain": "R",
+        "hit_antigen_chains": [
+          "H",
+          "G"
+        ]
+      }
+    ]
+  },
+  "5tlj_D_C_X": {
+    "query_pdb_field": "5tlj_D",
+    "query_cdrh3": "SRHRGNPFDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5tlj_H_G",
+        "hit_pdb_field": "5tlj_H",
+        "similarity": 1.0,
+        "hit_cdrh3": "SRHRGNPFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "G",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "5do2_C_D_B",
+        "hit_pdb_field": "5do2_C",
+        "similarity": 0.967391,
+        "hit_cdrh3": "TRDGNDYDY",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "5do2_H_L_A",
+        "hit_pdb_field": "5do2",
+        "similarity": 0.967391,
+        "hit_cdrh3": "TRDGNDYDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5nj6_H_L_A",
+        "hit_pdb_field": "5nj6",
+        "similarity": 0.967391,
+        "hit_cdrh3": "SRQDYYGSSYDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7kyo_H_L_B",
+        "hit_pdb_field": "7kyo",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARGPMALLYYRGFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "4zpv_H_L_R",
+        "hit_pdb_field": "4zpv",
+        "similarity": 0.956522,
+        "hit_cdrh3": "VRDGNSMDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "8g2o_H_L",
+        "hit_pdb_field": "8g2o",
+        "similarity": 0.956522,
+        "hit_cdrh3": "ARHYYGSEDYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 8,
+        "hit_id": "6jht_E_D_C",
+        "hit_pdb_field": "6jht",
+        "similarity": 0.956522,
+        "hit_cdrh3": "ARKVTSVAEYYFDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      }
+    ]
+  },
+  "7che_A_B_R": {
+    "query_pdb_field": "7che_A",
+    "query_cdrh3": "AKTRGRGLYDYVWGSKDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "7chc_A_B_R",
+        "hit_pdb_field": "7chc_A",
+        "similarity": 0.98913,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7e8c_K_I_B",
+        "hit_pdb_field": "7e8c_K",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "K",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7e8c_a_Z_C",
+        "hit_pdb_field": "7e8c_a",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "a",
+        "hit_light_chain": "Z",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7e8c_M_J_A",
+        "hit_pdb_field": "7e8c",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "M",
+        "hit_light_chain": "J",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7e8f_C_B_R",
+        "hit_pdb_field": "7e8f",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7chh_J_K_C",
+        "hit_pdb_field": "7chh",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "J",
+        "hit_light_chain": "K",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7chh_G_H_B",
+        "hit_pdb_field": "7chh_G",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "G",
+        "hit_light_chain": "H",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7chh_D_E_A",
+        "hit_pdb_field": "7chh_D",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "5tlk_H_G_Y": {
+    "query_pdb_field": "5tlk_H",
+    "query_cdrh3": "ARHRGNPFDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "8gh4_H_L_E",
+        "hit_pdb_field": "8gh4",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ARDFYDSKIFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "6jjp_D_E_F",
+        "hit_pdb_field": "6jjp",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ASPDSSGVAY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "F"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "6jjp_A_B_C",
+        "hit_pdb_field": "6jjp_A",
+        "similarity": 0.945652,
+        "hit_cdrh3": "ASPDSSGVAY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5kmv_E_I",
+        "hit_pdb_field": "5kmv",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ASGDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 5,
+        "hit_id": "5kmv_H_L",
+        "hit_pdb_field": "5kmv_H",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ASGDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 6,
+        "hit_id": "6xdg_B_D_E",
+        "hit_pdb_field": "6xdg",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARDRGTTMVPFDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "6att_H_L_A",
+        "hit_pdb_field": "6att",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARGGDAYNYYYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cdj_H_L_E",
+        "hit_pdb_field": "7cdj",
+        "similarity": 0.934783,
+        "hit_cdrh3": "ARDFSHQQLVPS",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      }
+    ]
+  },
+  "7d6i_B_C_A": {
+    "query_pdb_field": "7d6i",
+    "query_cdrh3": "TRAGWVRGAFDI",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "7vzt_B_C_A",
+        "hit_pdb_field": "7vzt",
+        "similarity": 1.0,
+        "hit_cdrh3": "TRAGWVRGAFDI",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "5x8m_B_C_A",
+        "hit_pdb_field": "5x8m",
+        "similarity": 0.978261,
+        "hit_cdrh3": "AREGGWFGELAFDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "8zhf_R_U_D",
+        "hit_pdb_field": "8zhf_R",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARGQLGPWVGVDY",
+        "hit_heavy_chain": "R",
+        "hit_light_chain": "U",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "8zhf_J_K_B",
+        "hit_pdb_field": "8zhf_J",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARGQLGPWVGVDY",
+        "hit_heavy_chain": "J",
+        "hit_light_chain": "K",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "8zhf_F_G_C",
+        "hit_pdb_field": "8zhf_F",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARGQLGPWVGVDY",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "G",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "8zhf_H_L_A",
+        "hit_pdb_field": "8zhf",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARGQLGPWVGVDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "8zhf_M_N_I",
+        "hit_pdb_field": "8zhf_M",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARGQLGPWVGVDY",
+        "hit_heavy_chain": "M",
+        "hit_light_chain": "N",
+        "hit_antigen_chains": [
+          "I"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "6x4t_B_E_C",
+        "hit_pdb_field": "6x4t_B",
+        "similarity": 0.978261,
+        "hit_cdrh3": "AREGILWFGDLPTF",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      }
+    ]
+  },
+  "8ds5_C_B_A": {
+    "query_pdb_field": "8ds5",
+    "query_cdrh3": "AREGDAMDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "4yhn_A_B",
+        "hit_pdb_field": "4yhn",
+        "similarity": 0.836957,
+        "hit_cdrh3": "TIGTSGWDYFDY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "8ts0_H_L_A",
+        "hit_pdb_field": "8ts0",
+        "similarity": 0.836957,
+        "hit_cdrh3": "ARKGRDYGTSHYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7s4g_H_L_J",
+        "hit_pdb_field": "7s4g",
+        "similarity": 0.836957,
+        "hit_cdrh3": "GRRNFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "J"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "4yhl_H_L",
+        "hit_pdb_field": "4yhl",
+        "similarity": 0.836957,
+        "hit_cdrh3": "TIGTSGYDYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 5,
+        "hit_id": "4ygv_A_B",
+        "hit_pdb_field": "4ygv",
+        "similarity": 0.836957,
+        "hit_cdrh3": "TIGTSGYDYFDY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 6,
+        "hit_id": "7s4g_C_D_G",
+        "hit_pdb_field": "7s4g_C",
+        "similarity": 0.836957,
+        "hit_cdrh3": "GRRNFDY",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "G"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7s4g_A_B_K",
+        "hit_pdb_field": "7s4g_A",
+        "similarity": 0.836957,
+        "hit_cdrh3": "GRRNFDY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "K"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "4yhk_H_L",
+        "hit_pdb_field": "4yhk",
+        "similarity": 0.836957,
+        "hit_cdrh3": "TIGTSGYDYFDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      }
+    ]
+  },
+  "5w9h_H_I_G": {
+    "query_pdb_field": "5w9h",
+    "query_cdrh3": "ARKSYYVDYVDAMDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5w9j_B_C_A",
+        "hit_pdb_field": "5w9j",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "5w9n_E_F_D",
+        "hit_pdb_field": "5w9n",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "5w9l_E_F_D",
+        "hit_pdb_field": "5w9l",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5w9k_E_F_D",
+        "hit_pdb_field": "5w9k_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "5w9j_H_I_G",
+        "hit_pdb_field": "5w9j_H",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": [
+          "G"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "5w9o_E_F_D",
+        "hit_pdb_field": "5w9o_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "5w9p_D_E_B",
+        "hit_pdb_field": "5w9p",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "5w9o_B_C_A",
+        "hit_pdb_field": "5w9o_B",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "5tlk_F_E_Y": {
+    "query_pdb_field": "5tlk",
+    "query_cdrh3": "ARSDYYGDYGFAY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5tlj_F_E",
+        "hit_pdb_field": "5tlj",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARSDYYGDYGFAY",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 2,
+        "hit_id": "7jix_H_L_A",
+        "hit_pdb_field": "7jix",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARGSNSFAY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7cw2_W_V_ed",
+        "hit_pdb_field": "7cw2_W",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "W",
+        "hit_light_chain": "V",
+        "hit_antigen_chains": [
+          "e",
+          "d"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7cw3_k_l_fe",
+        "hit_pdb_field": "7cw3_k",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "k",
+        "hit_light_chain": "l",
+        "hit_antigen_chains": [
+          "f",
+          "e"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7cw3_m_n_TS",
+        "hit_pdb_field": "7cw3_m",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "m",
+        "hit_light_chain": "n",
+        "hit_antigen_chains": [
+          "T",
+          "S"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7cw0_O_P_ED",
+        "hit_pdb_field": "7cw0",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "O",
+        "hit_light_chain": "P",
+        "hit_antigen_chains": [
+          "E",
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7cw3_o_p_NM",
+        "hit_pdb_field": "7cw3_o",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "o",
+        "hit_light_chain": "p",
+        "hit_antigen_chains": [
+          "N",
+          "M"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7cw0_Q_R_HG",
+        "hit_pdb_field": "7cw0_Q",
+        "similarity": 0.956044,
+        "hit_cdrh3": "ARGGLTIDY",
+        "hit_heavy_chain": "Q",
+        "hit_light_chain": "R",
+        "hit_antigen_chains": [
+          "H",
+          "G"
+        ]
+      }
+    ]
+  },
+  "7che_H_L_R": {
+    "query_pdb_field": "7che",
+    "query_cdrh3": "ARDLGEAGGMDV",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "7x63_H_L_R",
+        "hit_pdb_field": "7x63",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGEAGGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7x66_H_L_R",
+        "hit_pdb_field": "7x66",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGEAGGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7ek0_H_L_R",
+        "hit_pdb_field": "7ek0",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "6xc3_B_A_C",
+        "hit_pdb_field": "6xc3_B",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "A",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "8elo_H_L_A",
+        "hit_pdb_field": "8elo",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7f6y_H_L_R",
+        "hit_pdb_field": "7f6y",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "6xc2_X_Y_Z",
+        "hit_pdb_field": "6xc2",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "X",
+        "hit_light_chain": "Y",
+        "hit_antigen_chains": [
+          "Z"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7f6z_H_L_R",
+        "hit_pdb_field": "7f6z",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      }
+    ]
+  },
+  "5xku_C_B_A": {
+    "query_pdb_field": "5xku",
+    "query_cdrh3": "AGGSTGDRHYYYYGMDV",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "4yk4_C_B_A",
+        "hit_pdb_field": "4yk4",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARRRSDFETVDFIYHYMDV",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7sts_A_B_D",
+        "hit_pdb_field": "7sts",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDYYQLPMDV",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "4yk4_Z_Y_E",
+        "hit_pdb_field": "4yk4_Z",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARRRSDFETVDFIYHYMDV",
+        "hit_heavy_chain": "Z",
+        "hit_light_chain": "Y",
+        "hit_antigen_chains": [
+          "E"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7sts_H_L_C",
+        "hit_pdb_field": "7sts_H",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDYYQLPMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "4fqq_F_E",
+        "hit_pdb_field": "4fqq_F",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARTQQGKRIYGVFGDYYYYYYMDV",
+        "hit_heavy_chain": "F",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 6,
+        "hit_id": "4fqq_B_A",
+        "hit_pdb_field": "4fqq",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARTQQGKRIYGVVSFGDYYYYYYMDV",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "A",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 7,
+        "hit_id": "4fqq_H_L",
+        "hit_pdb_field": "4fqq_H",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARTQQGKRIYGVVSFGDYYYYYYMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": []
+      },
+      {
+        "rank": 8,
+        "hit_id": "5bv7_H_L_A",
+        "hit_pdb_field": "5bv7_H",
+        "similarity": 0.967391,
+        "hit_cdrh3": "ARERGYCSSTSCSRVMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "5w9h_B_C_A": {
+    "query_pdb_field": "5w9h_B",
+    "query_cdrh3": "ARKSYYVDYVDAMDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "5w9j_B_C_A",
+        "hit_pdb_field": "5w9j",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "5w9n_E_F_D",
+        "hit_pdb_field": "5w9n",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "5w9l_E_F_D",
+        "hit_pdb_field": "5w9l",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "5w9k_E_F_D",
+        "hit_pdb_field": "5w9k_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "5w9j_H_I_G",
+        "hit_pdb_field": "5w9j_H",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": [
+          "G"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "5w9o_E_F_D",
+        "hit_pdb_field": "5w9o_E",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "E",
+        "hit_light_chain": "F",
+        "hit_antigen_chains": [
+          "D"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "5w9p_D_E_B",
+        "hit_pdb_field": "5w9p",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "5w9o_B_C_A",
+        "hit_pdb_field": "5w9o_B",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARKSYYVDYVDAMDY",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "C",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "7chf_A_B_R": {
+    "query_pdb_field": "7chf",
+    "query_cdrh3": "AKTRGRGLYDYVWGSKDY",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "7chc_A_B_R",
+        "hit_pdb_field": "7chc_A",
+        "similarity": 0.98913,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "A",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7e8c_K_I_B",
+        "hit_pdb_field": "7e8c_K",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "K",
+        "hit_light_chain": "I",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7e8c_a_Z_C",
+        "hit_pdb_field": "7e8c_a",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "a",
+        "hit_light_chain": "Z",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7e8c_M_J_A",
+        "hit_pdb_field": "7e8c",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "M",
+        "hit_light_chain": "J",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "7e8f_C_B_R",
+        "hit_pdb_field": "7e8f",
+        "similarity": 0.989011,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "B",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7chh_J_K_C",
+        "hit_pdb_field": "7chh",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "J",
+        "hit_light_chain": "K",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "7chh_G_H_B",
+        "hit_pdb_field": "7chh_G",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "G",
+        "hit_light_chain": "H",
+        "hit_antigen_chains": [
+          "B"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7chh_D_E_A",
+        "hit_pdb_field": "7chh_D",
+        "similarity": 0.967391,
+        "hit_cdrh3": "AKTRGRGLYDYVWGSKDY",
+        "hit_heavy_chain": "D",
+        "hit_light_chain": "E",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      }
+    ]
+  },
+  "7chf_H_L_R": {
+    "query_pdb_field": "7chf_H",
+    "query_cdrh3": "ARDLGPYGMDV",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "8hwt_H_L_A",
+        "hit_pdb_field": "8hwt",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGPYGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7x1m_C_D_M",
+        "hit_pdb_field": "7x1m_C",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGPYGMDV",
+        "hit_heavy_chain": "C",
+        "hit_light_chain": "D",
+        "hit_antigen_chains": [
+          "M"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "8hws_H_L_A",
+        "hit_pdb_field": "8hws",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGPYGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "7ch4_H_L_R",
+        "hit_pdb_field": "7ch4",
+        "similarity": 0.98913,
+        "hit_cdrh3": "ARDLGPYGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "8elp_H_L_A",
+        "hit_pdb_field": "8elp",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7qf0_H_L_A",
+        "hit_pdb_field": "7qf0",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDGDYYGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "8elq_H_L_A",
+        "hit_pdb_field": "8elq",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "6xc3_B_A_C",
+        "hit_pdb_field": "6xc3_B",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "A",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      }
+    ]
+  },
+  "7chb_H_L_R": {
+    "query_pdb_field": "7chb",
+    "query_cdrh3": "ARDLGEAGGMDV",
+    "neighbors": [
+      {
+        "rank": 1,
+        "hit_id": "7x63_H_L_R",
+        "hit_pdb_field": "7x63",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGEAGGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 2,
+        "hit_id": "7x66_H_L_R",
+        "hit_pdb_field": "7x66",
+        "similarity": 1.0,
+        "hit_cdrh3": "ARDLGEAGGMDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 3,
+        "hit_id": "7ek0_H_L_R",
+        "hit_pdb_field": "7ek0",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 4,
+        "hit_id": "6xc3_B_A_C",
+        "hit_pdb_field": "6xc3_B",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "B",
+        "hit_light_chain": "A",
+        "hit_antigen_chains": [
+          "C"
+        ]
+      },
+      {
+        "rank": 5,
+        "hit_id": "8elo_H_L_A",
+        "hit_pdb_field": "8elo",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "A"
+        ]
+      },
+      {
+        "rank": 6,
+        "hit_id": "7f6y_H_L_R",
+        "hit_pdb_field": "7f6y",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      },
+      {
+        "rank": 7,
+        "hit_id": "6xc2_X_Y_Z",
+        "hit_pdb_field": "6xc2",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDLDVYGLDV",
+        "hit_heavy_chain": "X",
+        "hit_light_chain": "Y",
+        "hit_antigen_chains": [
+          "Z"
+        ]
+      },
+      {
+        "rank": 8,
+        "hit_id": "7f6z_H_L_R",
+        "hit_pdb_field": "7f6z",
+        "similarity": 0.978261,
+        "hit_cdrh3": "ARDAAVYGIDV",
+        "hit_heavy_chain": "H",
+        "hit_light_chain": "L",
+        "hit_antigen_chains": [
+          "R"
+        ]
+      }
+    ]
+  }
+}

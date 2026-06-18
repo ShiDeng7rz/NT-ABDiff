@@ -1,0 +1,17 @@
+mode: single_cdr
+model:
+  checkpoint: /home/nfs06/liups/diffab-main/logs/mix_gate_high_seq/5/codesign_single_2025_12_05__12_22_26/checkpoints/90000.pt
+sampling:
+  seed: 2022
+  sample_structure: true
+  sample_sequence: true
+  cdrs:
+  - H_CDR3
+  num_samples: 1
+dataset:
+  test:
+    type: sabdab
+    summary_path: ./data/sabdab_summary_all.tsv
+    chothia_dir: ./data/all_structures/chothia
+    processed_dir: ./data/processed
+    split: test
